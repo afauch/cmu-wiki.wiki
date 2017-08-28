@@ -1,0 +1,1 @@
+I'm trying out this Wiki as a way of capturing my classnotes in a more usable way. Linking concepts rather than segmenting by class.
