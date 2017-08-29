@@ -1,0 +1,1 @@
+Whitespace in text is like silence in music.
